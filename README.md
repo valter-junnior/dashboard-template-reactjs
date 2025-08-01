@@ -118,5 +118,3 @@ npm run lint    # Lint your code
 ## 💡 Final Thoughts
 
 This template was built with a focus on **developer agility** and **consistent visual/behavioral patterns**. It’s ideal for admin systems, CRMs, ERPs, control panels, and internal dashboards.
-
-Feel free to customize, extend, or modularize even further to suit your needs!
